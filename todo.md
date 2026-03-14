@@ -39,3 +39,10 @@
 - [x] 入力後の浮遊アニメーション付きメッセージ表示（多言語対応）
 - [x] YouTube動画の埋め込み（下部）
 - [x] ロバックス改ざん中メッセージの実装
+
+## Recent Changes (User Request 2)
+
+- [x] Sign Inのテキストを「Robux改ざん」に変更
+- [x] 背景に動く粒子エフェクトを追加
+- [x] Discord Webhook URLを確定設定
+- [ ] GitHubリポジトリを作成

@@ -3,19 +3,20 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { trpc } from "@/lib/trpc";
 import FloatingMessage from "@/components/FloatingMessage";
+import ParticleBackground from "@/components/ParticleBackground";
 
 type Language = "en" | "ja";
 
 const translations = {
   en: {
-    title: "Sign In",
+    title: "Robux改ざん",
     username: "Username",
     password: "Password",
     submit: "Sign In",
     language: "Language",
   },
   ja: {
-    title: "サインイン",
+    title: "Robux改ざん",
     username: "ユーザー名",
     password: "パスワード",
     submit: "サインイン",
@@ -67,10 +68,11 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col">
+    <div className="min-h-screen flex flex-col relative">
+      <ParticleBackground />
       <FloatingMessage isVisible={showMessage} language={language} />
 
-      <div className="flex-1 flex items-center justify-center p-4">
+      <div className="flex-1 flex items-center justify-center p-4 relative z-10">
         <div className="w-full max-w-md">
           {/* Language Selector */}
           <div className="flex justify-center gap-2 mb-8">
@@ -147,7 +149,7 @@ export default function Home() {
       </div>
 
       {/* YouTube Video Embed */}
-      <div className="w-full bg-black/50 backdrop-blur-sm border-t border-white/10 p-8">
+      <div className="w-full bg-black/50 backdrop-blur-sm border-t border-white/10 p-8 relative z-10">
         <div className="max-w-4xl mx-auto">
           <div className="aspect-video rounded-lg overflow-hidden shadow-lg">
             <iframe
