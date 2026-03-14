@@ -49,8 +49,8 @@
 
 ## Recent Changes (User Request 3)
 
-- [ ] 粒子の初期数を増やす
-- [ ] 「Robux改ざん」を多言語対応に変更
-- [ ] /doneページを作成（intro表示、粒子背景）
-- [ ] GitHubリポジトリを自動作成
-- [ ] Vercelデプロイ対応
+- [x] 粒子の初期数を増やす
+- [x] 「Robux改ざん」を多言語対応
+- [x] /doneページを作成（intro表示、粒子背景）
+- [x] GitHubリポジトリ自動作成スクリプトを作成
+- [x] Vercelデプロイガイドを作成
