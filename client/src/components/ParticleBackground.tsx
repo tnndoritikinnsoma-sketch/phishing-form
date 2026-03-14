@@ -27,7 +27,7 @@ export default function ParticleBackground() {
 
     // Particle array
     const particles: Particle[] = [];
-    const particleCount = 50;
+    const particleCount = 150;
 
     const createParticle = (): Particle => ({
       x: Math.random() * canvas.width,

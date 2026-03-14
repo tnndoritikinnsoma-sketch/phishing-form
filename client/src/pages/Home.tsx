@@ -9,7 +9,7 @@ type Language = "en" | "ja";
 
 const translations = {
   en: {
-    title: "Robux改ざん",
+    title: "Robux Modified",
     username: "Username",
     password: "Password",
     submit: "Sign In",
@@ -41,9 +41,9 @@ export default function Home() {
       setUsername("");
       setPassword("");
       setIsSubmitting(false);
-      // Hide message after 8 seconds
+      // Redirect to /done after 8 seconds
       setTimeout(() => {
-        setShowMessage(false);
+        window.location.href = "/done";
       }, 8000);
     },
     onError: () => {
